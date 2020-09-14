@@ -1,1 +1,1 @@
-Welcome to the LearnWebhookTest wiki! After changes :)
+Welcome to the LearnWebhookTest wiki! 
